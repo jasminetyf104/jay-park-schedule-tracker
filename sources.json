@@ -1,0 +1,29 @@
+{
+  "officialSchedule": "https://www.jaypark.com/schedule/list",
+  "officialNotice": "https://www.jaypark.com/notice",
+  "youtubeFeeds": [
+    { "name": "JAY PARK (official)", "channelId": "UCK5fO9Q2gitao0M5yQvPnvw", "authoritativeForHandles": true },
+    { "name": "MORE VISION (company)", "channelId": "UCkR_4hIKdUTWz9wMPB-du8Q", "authoritativeForHandles": true },
+    { "name": "제이팍씨 Jay Park", "channelId": "UCx0stkXtxaG3uKjFckx8XkA", "authoritativeForHandles": false }
+  ],
+  "news": [
+    "\"Jay Park\" concert OR tour OR festival OR \"fan meeting\" OR tickets",
+    "박재범 콘서트 OR 공연 OR 페스티벌 OR 팬미팅 OR 티켓"
+  ],
+  "leadKeywords": [
+    "concert", "tour", "festival", "fan meeting", "fanmeeting", "tickets", "ticket", "presale", "lineup", "line-up", "headline", "world tour", "show",
+    "콘서트", "공연", "투어", "페스티벌", "팬미팅", "티켓", "라인업", "출연"
+  ],
+  "leadExcludePatterns": ["J\\.Y\\. ?Park", "JYP", "Park Ji-?hyo", "Jay Park Jr"],
+  "accounts": [
+    { "platform": "instagram", "handle": "moresojuplease", "url": "https://www.instagram.com/moresojuplease/", "owner": "Jay Park" },
+    { "platform": "x", "handle": "JAYBUMAOM", "url": "https://x.com/JAYBUMAOM", "owner": "Jay Park" },
+    { "platform": "instagram", "handle": "morevision.kr", "url": "https://www.instagram.com/morevision.kr/", "owner": "MORE VISION" },
+    { "platform": "x", "handle": "MOREVISIONKR", "url": "https://x.com/MOREVISIONKR", "owner": "MORE VISION" },
+    { "platform": "instagram", "handle": "h1ghrmusic", "url": "https://www.instagram.com/h1ghrmusic/", "owner": "H1GHR MUSIC" }
+  ],
+  "overrides": {
+    "official-2026-12-20-9d29e2c5": { "timezone": "Asia/Phnom_Penh" },
+    "official-2027-01-10-128b97bc": { "title": "41st Golden Disc Awards with MBBank" }
+  }
+}

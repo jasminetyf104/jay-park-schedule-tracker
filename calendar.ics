@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jay-park-schedule-tracker//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Jay Park Schedule
+X-WR-CALDESC:Unofficial schedule tracker - verify with official sources
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:official-2026-12-20-9d29e2c5@jay-park-schedule-tracker
+DTSTAMP:20261207T080935Z
+DTSTART;TZID=Asia/Phnom_Penh:20261220T160000
+DTEND;TZID=Asia/Phnom_Penh:20261220T180000
+SUMMARY:Jay Park: GANZBERG SNOW
+LOCATION:Koh Pich\, Cambodia
+DESCRIPTION:Category: Appearance\nFrom the official schedule (https://www.j
+ aypark.com/schedule/list). Verify before attending.\nSource: https://www.j
+ aypark.com/schedule/list\nUnofficial tracker - verify before attending.
+URL:https://www.jaypark.com/schedule/list
+CATEGORIES:Appearance
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GANZBERG SNOW is coming up
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:official-2027-01-10-128b97bc@jay-park-schedule-tracker
+DTSTAMP:20261207T080935Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Jay Park: 41st Golden Disc Awards with MBBank
+DESCRIPTION:Category: Appearance\nFrom the official schedule (https://www.j
+ aypark.com/schedule/list)\; time TBA. Verify before attending.\nSource: ht
+ tps://www.jaypark.com/schedule/list\nUnofficial tracker - verify before at
+ tending.
+URL:https://www.jaypark.com/schedule/list
+CATEGORIES:Appearance
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:41st Golden Disc Awards with MBBank is coming up
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

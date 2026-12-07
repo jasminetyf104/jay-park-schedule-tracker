@@ -1,0 +1,12 @@
+{
+  "name": "jay-park-schedule-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static schedule tracker for Jay Park events",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "update": "node scripts/update.mjs",
+    "update:notify": "node scripts/update.mjs --notify",
+    "calendar": "node scripts/update.mjs --calendar-only"
+  }
+}

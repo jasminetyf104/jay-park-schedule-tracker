@@ -1,0 +1,66 @@
+[
+  {
+    "id": "official-2026-12-20-9d29e2c5",
+    "title": "GANZBERG SNOW",
+    "date": "2026-12-20",
+    "time": "16:00",
+    "location": "Koh Pich, Cambodia",
+    "category": "Appearance",
+    "url": "https://www.jaypark.com/schedule/list",
+    "notes": "From the official schedule (https://www.jaypark.com/schedule/list). Verify before attending.",
+    "source": "official",
+    "auto": true,
+    "timezone": "Asia/Phnom_Penh",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "official-2027-01-10-128b97bc",
+    "title": "41st Golden Disc Awards with MBBank",
+    "date": "2027-01-10",
+    "time": "",
+    "location": "",
+    "category": "Appearance",
+    "url": "https://www.jaypark.com/schedule/list",
+    "notes": "From the official schedule (https://www.jaypark.com/schedule/list); time TBA. Verify before attending.",
+    "source": "official",
+    "auto": true,
+    "titleOriginal": "제41회 골든디스크어워즈 with MBBank",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "title": "PLACEHOLDER: Example Single Release",
+    "date": "2027-02-01",
+    "time": "12:00",
+    "location": "Online / Streaming",
+    "category": "Release",
+    "url": "",
+    "notes": "Placeholder - not a real release date."
+  },
+  {
+    "title": "PLACEHOLDER: Example Concert",
+    "date": "2027-03-15",
+    "time": "19:30",
+    "location": "Example Arena, Seoul, South Korea",
+    "category": "Concert",
+    "url": "",
+    "notes": "Placeholder - verify with official sources before relying on it."
+  },
+  {
+    "title": "PLACEHOLDER: Example TV Appearance",
+    "date": "2027-04-10",
+    "time": "21:00",
+    "location": "Example Studio, Seoul, South Korea",
+    "category": "Appearance",
+    "url": "",
+    "notes": "Placeholder - not a real appearance."
+  },
+  {
+    "title": "PLACEHOLDER: Example Tour Stop",
+    "date": "2027-05-22",
+    "time": "20:00",
+    "location": "Example Hall, Los Angeles, USA",
+    "category": "Tour",
+    "url": "",
+    "notes": "Placeholder - not a real tour date."
+  }
+]
