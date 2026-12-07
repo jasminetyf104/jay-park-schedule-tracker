@@ -130,9 +130,10 @@ function buildIcs(events, stamp) {
   const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//jay-park-schedule-tracker//EN', 'CALSCALE:GREGORIAN',
     'X-WR-CALNAME:Jay Park Schedule', 'X-WR-CALDESC:Unofficial schedule tracker - verify with official sources',
     'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H'];
-  for (const e of events.filter((x) => !/^PLACEHOLDER/i.test(x.title)).sort(byDate)) {
+  for (const raw of [...events].sort(byDate)) {
+    const e = { ...raw, url: raw.ticketUrl || raw.url };
     const t = icsTimes(e);
-    const desc = [e.category && `Category: ${e.category}`, e.notes, e.url && `Source: ${e.url}`, 'Unofficial tracker - verify before attending.'].filter(Boolean).join('\n');
+    const desc = [e.category && `Category: ${e.category}`, e.notes, e.url && `Tickets / info: ${e.url}`, 'Unofficial tracker - verify before attending.'].filter(Boolean).join('\n');
     lines.push('BEGIN:VEVENT', `UID:${e.id || sha(e.title + e.date).slice(0, 16)}@jay-park-schedule-tracker`, `DTSTAMP:${stamp}`,
       t.start, t.end, `SUMMARY:${icsEscape(`Jay Park: ${e.title}`)}`,
       ...(e.location ? [`LOCATION:${icsEscape(e.location)}`] : []), `DESCRIPTION:${icsEscape(desc)}`,

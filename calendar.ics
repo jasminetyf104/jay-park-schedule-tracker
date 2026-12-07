@@ -8,15 +8,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:official-2026-12-20-9d29e2c5@jay-park-schedule-tracker
-DTSTAMP:20261207T080935Z
+DTSTAMP:20261207T083455Z
 DTSTART;TZID=Asia/Phnom_Penh:20261220T160000
 DTEND;TZID=Asia/Phnom_Penh:20261220T180000
 SUMMARY:Jay Park: GANZBERG SNOW
 LOCATION:Koh Pich\, Cambodia
-DESCRIPTION:Category: Appearance\nFrom the official schedule (https://www.j
- aypark.com/schedule/list). Verify before attending.\nSource: https://www.j
- aypark.com/schedule/list\nUnofficial tracker - verify before attending.
-URL:https://www.jaypark.com/schedule/list
+DESCRIPTION:Category: Appearance\nTime and venue from the official schedule
+ . Ticket link is a Trip.com listing\, not an official Ganzberg or Jay Park
+  source. Verify before buying.\nTickets / info: https://www.trip.com/event
+ s/phnom-penh--2026-ganzberg-snow-super-idol-next-chapter-music-festival-20
+ 261124/\nUnofficial tracker - verify before attending.
+URL:https://www.trip.com/events/phnom-penh--2026-ganzberg-snow-super-idol-n
+ ext-chapter-music-festival-20261124/
 CATEGORIES:Appearance
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -26,15 +29,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:official-2027-01-10-128b97bc@jay-park-schedule-tracker
-DTSTAMP:20261207T080935Z
+DTSTAMP:20261207T083455Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Jay Park: 41st Golden Disc Awards with MBBank
-DESCRIPTION:Category: Appearance\nFrom the official schedule (https://www.j
- aypark.com/schedule/list)\; time TBA. Verify before attending.\nSource: ht
- tps://www.jaypark.com/schedule/list\nUnofficial tracker - verify before at
- tending.
-URL:https://www.jaypark.com/schedule/list
+LOCATION:Vietnam Exposition Center (VEC)\, Hanoi\, Vietnam
+DESCRIPTION:Category: Appearance\nDate from the official schedule (time TBA
+ ). Venue and ticket link (TicketBox\, named by the organiser as an officia
+ l platform) come from the event's ticket listing\; his performance is not 
+ confirmed on the ticket page lineup. Verify before buying.\nTickets / info
+ : https://ticketbox.vn/the-41st-golden-disc-awards-26900\nUnofficial track
+ er - verify before attending.
+URL:https://ticketbox.vn/the-41st-golden-disc-awards-26900
 CATEGORIES:Appearance
 BEGIN:VALARM
 ACTION:DISPLAY

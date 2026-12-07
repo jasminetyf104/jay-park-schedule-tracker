@@ -1,7 +1,7 @@
 # jay-park-schedule-tracker
 A simple static web app listing Jay Park's concerts, releases, appearances and tours, with category filtering and date sorting.
 
-> **Note:** Events with `"auto": true` in `events.json` are pulled from the official schedule (https://www.jaypark.com/schedule/list) by `npm run update`; re-verify before relying on them. Entries labeled `PLACEHOLDER` are examples only and are excluded from the calendar.
+> **Note:** Events with `"auto": true` in `events.json` are pulled from the official schedule (https://www.jaypark.com/schedule/list) by `npm run update`; re-verify before relying on them.
 
 ## Run
 
@@ -33,15 +33,15 @@ Edit `events.json` and add an object to the array:
 
 - `date`: `YYYY-MM-DD` (required); `time`: 24h `HH:MM` (optional, local to the venue); `timezone`: optional IANA name such as `Asia/Seoul` so the calendar shows the right local time.
 - `category`: any string, e.g. `Concert`, `Release`, `Appearance`, `Tour`. New categories appear in the filter automatically.
-- `url` and `notes` are optional. Don't set `"auto": true` on manual entries (the updater owns those).
-- Remove the `PLACEHOLDER` entries once real ones are added, then run `npm run calendar` to rebuild `calendar.ics`.
+- `url` and `notes` are optional. Clicking an event opens `ticketUrl` if set (ticket purchase page), otherwise `url` (event page). Use only official or clearly named ticket sellers. Don't set `"auto": true` on manual entries (the updater owns those).
+- `events.json` starts with no manual entries. For auto events, add `ticketUrl`, `location` or `notes` under `overrides` in `sources.json` (keyed by event `id`), since the updater rewrites `events.json`. Run `npm run calendar` after manual edits to rebuild `calendar.ics`.
 
 ## Automatic updates, notifications and calendar
 
 `npm run update` (Node 18+, no dependencies) does the following:
 
 1. **Events:** reads the official schedule and adds, changes or removes `"auto": true` events in `events.json`. Manual entries are never touched. Per-event fixes (English title, timezone) go in `overrides` in `sources.json`, keyed by the event `id`.
-2. **Calendar:** regenerates `calendar.ics` (placeholders excluded; each event has a reminder, one day before for timed events and 9am the day before for all-day ones).
+2. **Calendar:** regenerates `calendar.ics` (each event links to its ticket or event page and has a reminder: one day before for timed events, 9am the day before for all-day ones).
 3. **Leads:** scans his and MORE VISION's YouTube feeds, the official notice page and Google News for concert, tour, festival or ticket mentions. These are **unverified leads** in `leads.json` and are never added to the calendar automatically. Check each one against an official source, then add it to `events.json` by hand. Leads can be stale, for example a re-dated news article about a past show.
 4. **Accounts:** checks that the Instagram and X handles in `sources.json` are still listed in his latest official YouTube video descriptions and still resolve. Anything not listed is flagged ⚠️ in the report so you can look for a changed handle.
 

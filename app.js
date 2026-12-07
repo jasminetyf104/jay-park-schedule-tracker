@@ -26,30 +26,29 @@ function render() {
   emptyEl.hidden = items.length > 0;
   for (const e of items) {
     const d = new Date(`${e.date}T00:00`);
+    const link = e.ticketUrl || e.url;
     const li = el('li');
+    const card = link ? el('a', 'card') : el('div', 'card');
+    if (link) {
+      card.href = link;
+      card.target = '_blank';
+      card.rel = 'noopener noreferrer';
+    }
     const date = el('div', 'date');
     date.append(
       el('div', 'day', String(d.getDate())),
       el('div', 'mon', d.toLocaleDateString(undefined, { month: 'short', year: 'numeric' }))
     );
     const info = el('div', 'info');
-    const title = el('h2');
-    if (e.url) {
-      const a = el('a', '', e.title);
-      a.href = e.url;
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      title.append(a);
-    } else {
-      title.textContent = e.title;
-    }
     info.append(
       el('span', 'badge', e.category),
-      title,
+      el('h2', '', e.title),
       el('p', '', [e.time, e.location].filter(Boolean).join(' · '))
     );
-    if (e.notes) info.append(el('p', '', e.notes));
-    li.append(date, info);
+    if (e.notes) info.append(el('p', 'notes', e.notes));
+    if (link) info.append(el('p', 'cta', e.ticketUrl ? 'Tickets & details →' : 'Event details →'));
+    card.append(date, info);
+    li.append(card);
     listEl.append(li);
   }
 }

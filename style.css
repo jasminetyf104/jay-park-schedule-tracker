@@ -11,7 +11,11 @@ main { max-width: 720px; margin: 0 auto; padding: 16px; }
 .controls .check { flex-direction: row; align-items: center; }
 select { padding: 8px 10px; font-size: 14px; background: #1b1b22; color: #f2f2f5; border: 1px solid #333; border-radius: 8px; }
 ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-li { display: flex; gap: 16px; background: #1b1b22; border-left: 4px solid #e63946; border-radius: 10px; padding: 16px; }
+li { background: #1b1b22; border-left: 4px solid #e63946; border-radius: 10px; }
+.card { display: flex; gap: 16px; padding: 16px; color: inherit; text-decoration: none; border-radius: 10px; }
+a.card:hover { background: #24242d; }
+.cta { color: #e63946 !important; font-weight: 600; margin-top: 6px !important; }
+.notes { font-size: 12px !important; color: #888 !important; }
 .date { min-width: 64px; text-align: center; }
 .date .day { font-size: 30px; font-weight: 800; line-height: 1; color: #fff; }
 .date .mon { font-size: 12px; text-transform: uppercase; color: #aaa; }

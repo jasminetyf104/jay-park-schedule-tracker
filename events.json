@@ -7,10 +7,11 @@
     "location": "Koh Pich, Cambodia",
     "category": "Appearance",
     "url": "https://www.jaypark.com/schedule/list",
-    "notes": "From the official schedule (https://www.jaypark.com/schedule/list). Verify before attending.",
+    "notes": "Time and venue from the official schedule. Ticket link is a Trip.com listing, not an official Ganzberg or Jay Park source. Verify before buying.",
     "source": "official",
     "auto": true,
     "timezone": "Asia/Phnom_Penh",
+    "ticketUrl": "https://www.trip.com/events/phnom-penh--2026-ganzberg-snow-super-idol-next-chapter-music-festival-20261124/",
     "firstSeen": "2026-12-07"
   },
   {
@@ -18,49 +19,14 @@
     "title": "41st Golden Disc Awards with MBBank",
     "date": "2027-01-10",
     "time": "",
-    "location": "",
+    "location": "Vietnam Exposition Center (VEC), Hanoi, Vietnam",
     "category": "Appearance",
     "url": "https://www.jaypark.com/schedule/list",
-    "notes": "From the official schedule (https://www.jaypark.com/schedule/list); time TBA. Verify before attending.",
+    "notes": "Date from the official schedule (time TBA). Venue and ticket link (TicketBox, named by the organiser as an official platform) come from the event's ticket listing; his performance is not confirmed on the ticket page lineup. Verify before buying.",
     "source": "official",
     "auto": true,
+    "ticketUrl": "https://ticketbox.vn/the-41st-golden-disc-awards-26900",
     "titleOriginal": "제41회 골든디스크어워즈 with MBBank",
     "firstSeen": "2026-12-07"
-  },
-  {
-    "title": "PLACEHOLDER: Example Single Release",
-    "date": "2027-02-01",
-    "time": "12:00",
-    "location": "Online / Streaming",
-    "category": "Release",
-    "url": "",
-    "notes": "Placeholder - not a real release date."
-  },
-  {
-    "title": "PLACEHOLDER: Example Concert",
-    "date": "2027-03-15",
-    "time": "19:30",
-    "location": "Example Arena, Seoul, South Korea",
-    "category": "Concert",
-    "url": "",
-    "notes": "Placeholder - verify with official sources before relying on it."
-  },
-  {
-    "title": "PLACEHOLDER: Example TV Appearance",
-    "date": "2027-04-10",
-    "time": "21:00",
-    "location": "Example Studio, Seoul, South Korea",
-    "category": "Appearance",
-    "url": "",
-    "notes": "Placeholder - not a real appearance."
-  },
-  {
-    "title": "PLACEHOLDER: Example Tour Stop",
-    "date": "2027-05-22",
-    "time": "20:00",
-    "location": "Example Hall, Los Angeles, USA",
-    "category": "Tour",
-    "url": "",
-    "notes": "Placeholder - not a real tour date."
   }
 ]

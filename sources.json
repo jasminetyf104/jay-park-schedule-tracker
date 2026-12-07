@@ -23,7 +23,16 @@
     { "platform": "instagram", "handle": "h1ghrmusic", "url": "https://www.instagram.com/h1ghrmusic/", "owner": "H1GHR MUSIC" }
   ],
   "overrides": {
-    "official-2026-12-20-9d29e2c5": { "timezone": "Asia/Phnom_Penh" },
-    "official-2027-01-10-128b97bc": { "title": "41st Golden Disc Awards with MBBank" }
+    "official-2026-12-20-9d29e2c5": {
+      "timezone": "Asia/Phnom_Penh",
+      "ticketUrl": "https://www.trip.com/events/phnom-penh--2026-ganzberg-snow-super-idol-next-chapter-music-festival-20261124/",
+      "notes": "Time and venue from the official schedule. Ticket link is a Trip.com listing, not an official Ganzberg or Jay Park source. Verify before buying."
+    },
+    "official-2027-01-10-128b97bc": {
+      "title": "41st Golden Disc Awards with MBBank",
+      "location": "Vietnam Exposition Center (VEC), Hanoi, Vietnam",
+      "ticketUrl": "https://ticketbox.vn/the-41st-golden-disc-awards-26900",
+      "notes": "Date from the official schedule (time TBA). Venue and ticket link (TicketBox, named by the organiser as an official platform) come from the event's ticket listing; his performance is not confirmed on the ticket page lineup. Verify before buying."
+    }
   }
 }
