@@ -1,0 +1,32 @@
+[
+  {
+    "id": "official-2026-12-20-9d29e2c5",
+    "title": "GANZBERG SNOW",
+    "date": "2026-12-20",
+    "time": "16:00",
+    "location": "Koh Pich, Cambodia",
+    "category": "Appearance",
+    "url": "https://www.jaypark.com/schedule/list",
+    "notes": "Time and venue from the official schedule. Ticket link is a Trip.com listing, not an official Ganzberg or Jay Park source. Verify before buying.",
+    "source": "official",
+    "auto": true,
+    "timezone": "Asia/Phnom_Penh",
+    "ticketUrl": "https://www.trip.com/events/phnom-penh--2026-ganzberg-snow-super-idol-next-chapter-music-festival-20261124/",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "official-2027-01-10-128b97bc",
+    "title": "41st Golden Disc Awards with MBBank",
+    "date": "2027-01-10",
+    "time": "",
+    "location": "Vietnam Exposition Center (VEC), Hanoi, Vietnam",
+    "category": "Appearance",
+    "url": "https://www.jaypark.com/schedule/list",
+    "notes": "Date from the official schedule (time TBA). Venue and ticket link (TicketBox, named by the organiser as an official platform) come from the event's ticket listing; his performance is not confirmed on the ticket page lineup. Verify before buying.",
+    "source": "official",
+    "auto": true,
+    "ticketUrl": "https://ticketbox.vn/the-41st-golden-disc-awards-26900",
+    "titleOriginal": "제41회 골든디스크어워즈 with MBBank",
+    "firstSeen": "2026-12-07"
+  }
+]

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jay Park Schedule Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="wordmark">Jay <span>Park</span></h1>
+    <p class="sub">Schedule Tracker</p>
+    <p class="note">Unofficial tracker. Verify dates and tickets with <a href="https://www.jaypark.com/schedule/list" style="color:inherit">the official schedule</a>.</p>
+  </header>
+  <main>
+    <div class="controls">
+      <label>Category
+        <select id="category"><option value="all">All</option></select>
+      </label>
+      <label>Sort by date
+        <select id="sort">
+          <option value="asc">Soonest first</option>
+          <option value="desc">Latest first</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="upcoming"> Upcoming only</label>
+    </div>
+    <ul id="events"></ul>
+    <p id="empty" hidden>No events match.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
