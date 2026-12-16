@@ -28,5 +28,18 @@
     "ticketUrl": "https://ticketbox.vn/the-41st-golden-disc-awards-26900",
     "titleOriginal": "제41회 골든디스크어워즈 with MBBank",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "official-2027-04-09-2eb099ad",
+    "title": "RAPBEAT 2027",
+    "date": "2027-04-09",
+    "time": "",
+    "location": "",
+    "category": "Appearance",
+    "url": "https://www.jaypark.com/schedule/list",
+    "notes": "From the official schedule (https://www.jaypark.com/schedule/list); time TBA. Verify before attending.",
+    "source": "official",
+    "auto": true,
+    "firstSeen": "2026-12-16"
   }
 ]
