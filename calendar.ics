@@ -7,8 +7,26 @@ X-WR-CALDESC:Unofficial schedule tracker - verify with official sources
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:official-2026-12-18-c46ddd0f@jay-park-schedule-tracker
+DTSTAMP:20261217T124308Z
+DTSTART:20261218T190000
+DTEND:20261218T210000
+SUMMARY:Jay Park: 2026 KBS 가요대축제 글로벌 페스티벌
+DESCRIPTION:Category: Appearance\nFrom the official schedule (https://www.j
+ aypark.com/schedule/list). Verify before attending.\nTickets / info: https
+ ://www.jaypark.com/schedule/list\nUnofficial tracker - verify before atten
+ ding.
+URL:https://www.jaypark.com/schedule/list
+CATEGORIES:Appearance
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026 KBS 가요대축제 글로벌 페스티벌 is coming up
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:official-2026-12-20-9d29e2c5@jay-park-schedule-tracker
-DTSTAMP:20261216T054723Z
+DTSTAMP:20261217T124308Z
 DTSTART;TZID=Asia/Phnom_Penh:20261220T160000
 DTEND;TZID=Asia/Phnom_Penh:20261220T180000
 SUMMARY:Jay Park: GANZBERG SNOW
@@ -29,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:official-2027-01-10-128b97bc@jay-park-schedule-tracker
-DTSTAMP:20261216T054723Z
+DTSTAMP:20261217T124308Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Jay Park: 41st Golden Disc Awards with MBBank
@@ -50,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:official-2027-04-09-2eb099ad@jay-park-schedule-tracker
-DTSTAMP:20261216T054723Z
+DTSTAMP:20261217T124308Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Jay Park: RAPBEAT 2027
